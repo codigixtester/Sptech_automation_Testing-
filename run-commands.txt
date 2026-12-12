@@ -1,0 +1,59 @@
+# SPTech Playwright Automation - Complete Run Commands
+
+## 0. Run All Tests
+npx playwright test --project=chromium --reporter=list,html
+npx playwright show-report
+
+## 1. End-to-End ERP Flow (Sales -> Design -> BOM -> Quotation -> Customer PO -> Sales Order)
+npx playwright test tests/e2e/sales-to-design.spec.js --project=chromium --reporter=list
+npx playwright test tests/e2e/sales-to-design.spec.js --project=chromium --headed
+
+## 2. Auth Module
+npx playwright test tests/auth/login.spec.js --project=chromium --reporter=list
+npx playwright test tests/auth/login.spec.js --project=chromium --headed
+
+## 3. Sales Module
+npx playwright test tests/sales/sales.spec.js --project=chromium --reporter=list
+npx playwright test tests/sales/sales.spec.js --project=chromium --headed
+
+npx playwright test tests/sales/sales-smoke.spec.js --project=chromium --reporter=list
+npx playwright test tests/sales/sales-smoke.spec.js --project=chromium --headed
+
+npx playwright test tests/sales/customer-requirements.spec.js --project=chromium --reporter=list
+npx playwright test tests/sales/customer-requirements.spec.js --project=chromium --headed
+
+npx playwright test tests/sales/customer-drawing-validation.spec.js --project=chromium --reporter=list
+npx playwright test tests/sales/customer-drawing-validation.spec.js --project=chromium --headed
+
+npx playwright test tests/sales/customer-requirement-delete.spec.js --project=chromium --reporter=list
+npx playwright test tests/sales/customer-requirement-delete.spec.js --project=chromium --headed
+
+## 4. Design Module
+npx playwright test tests/design/design.spec.js --project=chromium --reporter=list
+npx playwright test tests/design/part-details.spec.js --project=chromium --reporter=list
+
+npx playwright test tests/design/design-drawing-master.spec.js --project=chromium --reporter=list,html
+npx playwright test tests/design/design-drawing-master.spec.js --project=chromium --headed --reporter=list,html
+
+npx playwright test tests/design/design-drawing-validation.spec.js --project=chromium --reporter=list
+npx playwright test tests/design/design-drawing-validation.spec.js --project=chromium --headed
+
+## 5. Admin Module
+npx playwright test tests/admin/dashboard.spec.js --project=chromium --reporter=list
+npx playwright test tests/admin/project-analysis.spec.js --project=chromium --reporter=list
+npx playwright test tests/admin/material-consumption.spec.js --project=chromium --reporter=list
+npx playwright test tests/admin/machine-analysis.spec.js --project=chromium --reporter=list
+npx playwright test tests/admin/oee-analysis.spec.js --project=chromium --reporter=list
+npx playwright test tests/admin/approvals.spec.js --project=chromium --reporter=list
+npx playwright test tests/admin/active-clients.spec.js --project=chromium --reporter=list
+npx playwright test tests/admin/suppliers.spec.js --project=chromium --reporter=list
+npx playwright test tests/admin/company-master.spec.js --project=chromium --reporter=list
+npx playwright test tests/admin/admin-master.spec.js --project=chromium --reporter=list
+
+## 6. Other Department Modules
+npx playwright test tests/purchase/purchase.spec.js --project=chromium --reporter=list
+npx playwright test tests/production/production.spec.js --project=chromium --reporter=list
+npx playwright test tests/quality/quality.spec.js --project=chromium --reporter=list
+npx playwright test tests/shipment/shipment.spec.js --project=chromium --reporter=list
+npx playwright test tests/accounts/accounts.spec.js --project=chromium --reporter=list
+npx playwright test tests/inventory/inventory.spec.js --project=chromium --reporter=list
