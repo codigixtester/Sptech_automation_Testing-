@@ -42,7 +42,7 @@ test.describe('Customer Requirements Page', () => {
     let projectId = await crPage.saveRequirement();
     if (!projectId) {
       const createdRows = crPage.tableRows
-        .filter({ hasText: /Gabriel/i })
+        .filter({ hasText: new RegExp(CLIENT_TEST_DATA.clientName.split(' ')[0], 'i') })
         .filter({ hasText: '1 Drawing' })
         .filter({ hasText: 'Created' });
       await createdRows.first().waitFor({ state: 'visible', timeout: 30000 });

@@ -72,7 +72,7 @@ test.describe.serial('Drawing Master & Downstream Item Master Validation', () =>
     await page.locator('table tbody tr button').first().waitFor({ state: 'visible', timeout: 45000 }).catch(() => {});
     const createdRow = page
       .locator('table tbody tr')
-      .filter({ hasText: savedProject ? savedProject : /Gabriel/i })
+      .filter({ hasText: savedProject ? savedProject : new RegExp(CLIENT_TEST_DATA.clientName.split(' ')[0], 'i') })
       .filter({ hasText: '2 Drawings' })
       .filter({ hasText: 'Created' })
       .first();

@@ -59,7 +59,7 @@ test.describe.serial('Sales Module', () => {
 
     const createdRow = page
       .locator('table tbody tr')
-      .filter({ hasText: /Gabriel/i })
+      .filter({ hasText: new RegExp(CLIENT_TEST_DATA.clientName.split(' ')[0], 'i') })
       .filter({ hasText: '3 Drawings' })
       .filter({ hasText: 'Created' })
       .first();

@@ -79,7 +79,7 @@ test.describe.serial('Customer Drawing Upload & Assignment Validation', () => {
     await page.locator('table tbody tr button').first().waitFor({ state: 'visible', timeout: 45000 }).catch(() => {});
     const createdRow = page
       .locator('table tbody tr')
-      .filter({ hasText: savedProject ? savedProject : /Gabriel/i })
+      .filter({ hasText: savedProject ? savedProject : new RegExp(CLIENT_TEST_DATA.clientName.split(' ')[0], 'i') })
       .filter({ hasText: 'Created' })
       .first();
     await expect(createdRow).toBeVisible({ timeout: 30000 });
@@ -91,7 +91,7 @@ test.describe.serial('Customer Drawing Upload & Assignment Validation', () => {
     // Locate the Created row and send to Design
     const createdRow = page
       .locator('table tbody tr')
-      .filter({ hasText: /Gabriel/i })
+      .filter({ hasText: new RegExp(CLIENT_TEST_DATA.clientName.split(' ')[0], 'i') })
       .filter({ hasText: 'Created' })
       .first();
     await expect(createdRow).toBeVisible({ timeout: 30000 });

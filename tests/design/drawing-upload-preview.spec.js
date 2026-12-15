@@ -134,7 +134,7 @@ test.describe.serial('Drawing Upload, File Handling & Document Preview Validatio
     await page.locator('table tbody tr button').first().waitFor({ state: 'visible', timeout: 45000 }).catch(() => {});
     if (!createdProjectId) {
       const createdRows = page.locator('table tbody tr')
-        .filter({ hasText: /Gabriel/i })
+        .filter({ hasText: new RegExp(CLIENT_TEST_DATA.clientName.split(' ')[0], 'i') })
         .filter({ hasText: '1 Drawing' })
         .filter({ hasText: 'Created' });
       await createdRows.first().waitFor({ state: 'visible', timeout: 30000 });

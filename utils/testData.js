@@ -28,7 +28,7 @@ const ADMIN_MODULES = {
 const DUMMY_PDF_PATH = path.resolve(__dirname, 'dummy-drawing.pdf');
 
 const CLIENT_TEST_DATA = {
-  clientName: 'Gabriel India Ltd - Chakan',
+  clientName: 'SIDEL INDIA PVT. LTD.',
   customerType: 'Regular',
   city: 'Pune',
   state: 'Maharashtra',
