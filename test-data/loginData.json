@@ -1,0 +1,49 @@
+{
+  "roles": {
+    "admin": {
+      "buttonName": "Admin Full Access",
+      "expectedUrlPattern": "/admin/dashboard",
+      "roleLabel": "Admin"
+    },
+    "sales": {
+      "buttonName": "Sales Sales Module",
+      "expectedUrlPattern": "/sales/dashboard",
+      "roleLabel": "Sales"
+    },
+    "design": {
+      "buttonName": "Design Orders & Files",
+      "expectedUrlPattern": "/design/dashboard",
+      "roleLabel": "Design Engineer"
+    },
+    "purchase": {
+      "buttonName": "Purchase PO & Vendors",
+      "expectedUrlPattern": "/purchase",
+      "roleLabel": "Purchase"
+    },
+    "production": {
+      "buttonName": "Production Inventory & GRN",
+      "expectedUrlPattern": "/production",
+      "roleLabel": "Production"
+    },
+    "quality": {
+      "buttonName": "Quality QC & Inspection",
+      "expectedUrlPattern": "/quality",
+      "roleLabel": "Quality"
+    },
+    "shipment": {
+      "buttonName": "Shipment Dispatch",
+      "expectedUrlPattern": "/shipment",
+      "roleLabel": "Shipment"
+    },
+    "accounts": {
+      "buttonName": "Accounts Billing",
+      "expectedUrlPattern": "/accounts",
+      "roleLabel": "Accounts"
+    },
+    "inventory": {
+      "buttonName": "Inventory Stock",
+      "expectedUrlPattern": "/inventory",
+      "roleLabel": "Inventory"
+    }
+  }
+}

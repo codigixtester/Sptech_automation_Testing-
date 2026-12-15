@@ -1,0 +1,16 @@
+{
+  "validItem": {
+    "itemGroup": "Raw Material",
+    "uom": "Kg",
+    "valuationRate": 250,
+    "hsnCode": "7604"
+  },
+  "searchSamples": {
+    "screwCode": "00000012011",
+    "nutCode": "00000013039"
+  },
+  "negativeInputs": {
+    "emptyName": "",
+    "negativeRate": -50
+  }
+}

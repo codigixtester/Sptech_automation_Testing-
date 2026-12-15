@@ -13,7 +13,8 @@ import { defineConfig, devices } from '@playwright/test';
  * @see https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
-  testDir: './tests',
+  testDir: '.',
+  testMatch: ['tests/**/*.spec.js', 'api-tests/**/*.spec.js'],
   timeout: 60000,
   /* Run tests in files in parallel */
   fullyParallel: true,
@@ -24,12 +25,17 @@ export default defineConfig({
   /* Run sequentially to avoid overloading the live remote server */
   workers: 1,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: 'html',
+  reporter: [
+    ['list'],
+    ['html', { outputFolder: 'reports/html', open: 'never' }],
+  ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
-    baseURL: 'https://sptech.codigixinfotech.com',
+    baseURL: process.env.BASE_URL || 'https://sptech.codigixinfotech.com',
     navigationTimeout: 45000,
+    screenshot: 'only-on-failure',
+    video: 'retain-on-failure',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',

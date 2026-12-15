@@ -1,0 +1,27 @@
+{
+  "partDrawingTemplate": {
+    "prefix": "DRW-PART",
+    "description": "Standard Aluminium Part Profile",
+    "hsn": "7604",
+    "deliveryDate": "2026-12-31",
+    "rev": "A",
+    "qty": 2,
+    "type": "Part",
+    "notes": "Automated part drawing payload"
+  },
+  "assemblyDrawingTemplate": {
+    "prefix": "DRW-ASM",
+    "description": "Standard Aluminium Assembly Frame",
+    "hsn": "7610",
+    "deliveryDate": "2026-12-31",
+    "rev": "A",
+    "qty": 1,
+    "type": "Assembly",
+    "notes": "Automated assembly drawing payload"
+  },
+  "negativeInputs": {
+    "emptyDrawingNo": "",
+    "invalidQtyZero": 0,
+    "invalidQtyNegative": -1
+  }
+}

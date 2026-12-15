@@ -1,3 +1,4 @@
+
 const { LoginPage } = require('./LoginPage');
 const { AdminDashboardPage } = require('./admin/AdminDashboardPage');
 const { ProjectAnalysisPage } = require('./admin/ProjectAnalysisPage');
@@ -18,6 +19,7 @@ const { DesignPage } = require('./design/DesignPage');
 const { DrawingMasterPage } = require('./design/DrawingMasterPage');
 const { ItemsMasterPage } = require('./design/ItemsMasterPage');
 const { PartDetailsPage } = require('./design/PartDetailsPage');
+const { AssemblyBOMPage } = require('./design/AssemblyBOMPage');
 const { PurchasePage } = require('./purchase/PurchasePage');
 const { ProductionPage } = require('./production/ProductionPage');
 const { QualityPage } = require('./quality/QualityPage');
@@ -60,6 +62,7 @@ class PageFactory {
     this.drawingMasterPage = new DrawingMasterPage(page);
     this.itemsMasterPage = new ItemsMasterPage(page);
     this.partDetailsPage = new PartDetailsPage(page);
+    this.assemblyBOMPage = new AssemblyBOMPage(page);
 
     // Other department role modules
     this.purchasePage = new PurchasePage(page);

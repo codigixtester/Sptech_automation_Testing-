@@ -1,0 +1,71 @@
+{
+  "existingPartBoms": {
+    "part1": {
+      "drawingNo": "DRW-P1-E2E-5198",
+      "itemCode": "PART-E2EPARTPROFILE1-0025",
+      "description": "E2E Part Profile 1"
+    },
+    "part2": {
+      "drawingNo": "DRW-P2-E2E-5198",
+      "itemCode": "PART-E2EPARTPROFILE2-0025",
+      "description": "E2E Part Profile 2"
+    }
+  },
+  "rawMaterials": {
+    "screw": {
+      "materialCode": "00000012011",
+      "materialText": "00000012011- SCREW ISO4029 M05X010-45H",
+      "quantity": 3,
+      "length": 100.5,
+      "width": 50.25,
+      "thickness": 10.5,
+      "rate": 150
+    },
+    "nut": {
+      "materialCode": "00000013039",
+      "materialText": "00000013039-NUT ISO4035-M05-05-",
+      "quantity": 5,
+      "length": 120.25,
+      "width": 60.5,
+      "thickness": 12,
+      "rate": 200
+    }
+  },
+  "operations": {
+    "cncTurning": {
+      "operationName": "CNC Turning",
+      "workstation": "WS-0009 - CNC Turning 1",
+      "cycleTime": 15,
+      "setupTime": 10,
+      "hourlyRate": 500
+    },
+    "vmc": {
+      "operationName": "VMC",
+      "workstation": "WS-0010 - VMC MILLING 1",
+      "cycleTime": 20,
+      "setupTime": 15,
+      "hourlyRate": 600
+    },
+    "assemblyFitment": {
+      "operationName": "Assembly Fitment",
+      "workstation": "WS-0025 - Assembly Fitment",
+      "cycleTime": 30,
+      "setupTime": 10,
+      "hourlyRate": 500
+    },
+    "qcInspection": {
+      "operationName": "QC Inspection",
+      "workstation": "WS-0024 - QC Inspection",
+      "cycleTime": 15,
+      "setupTime": 5,
+      "hourlyRate": 350
+    }
+  },
+  "quantityValidationCases": {
+    "empty": "",
+    "zero": "0",
+    "negative": "-5",
+    "decimal": "2.5",
+    "positive": "3"
+  }
+}

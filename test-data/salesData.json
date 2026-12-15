@@ -1,0 +1,13 @@
+{
+  "defaultClient": {
+    "clientName": "SIDEL INDIA PVT. LTD.",
+    "customerType": "Regular",
+    "city": "Pune",
+    "state": "Maharashtra"
+  },
+  "quotationDefaults": {
+    "validityDays": 30,
+    "paymentTerms": "30 Days",
+    "deliveryTerms": "Ex-Works"
+  }
+}
