@@ -9,7 +9,7 @@ on:
       suite:
         description: 'Playwright test suite to execute (matches package.json scripts)'
         required: true
-        default: 'smoke'
+        default: 'e2e'
         type: choice
         options:
           - smoke
