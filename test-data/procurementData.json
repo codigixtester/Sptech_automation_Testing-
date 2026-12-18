@@ -1,0 +1,17 @@
+{
+  "supplierTemplate": {
+    "gstin": "27AABCU9603R1ZM",
+    "group": "Aluminium Raw Material",
+    "leadTime": "7 days",
+    "email": "qa.vendor@example.com",
+    "phone": "9876543210",
+    "address": "MIDC Bhosari, Pune, Maharashtra"
+  },
+  "rfqDefaults": {
+    "gstPercent": "18",
+    "drawingQuery": "DRW-ASM-E2E-5198"
+  },
+  "poDefaults": {
+    "drawingQuery": "DRW-ASM-E2E-5198"
+  }
+}

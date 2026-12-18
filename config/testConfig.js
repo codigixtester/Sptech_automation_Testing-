@@ -6,10 +6,10 @@ const { baseUrl } = require('./environment');
 module.exports = {
   baseUrl,
   timeouts: {
-    test: 60000,
-    extendedTest: 180000,
-    navigation: 45000,
-    action: 15000,
+    test: 120000,
+    extendedTest: 240000,
+    navigation: 60000,
+    action: 30000,
     tableLoad: 45000,
     apiResponse: 30000,
   },

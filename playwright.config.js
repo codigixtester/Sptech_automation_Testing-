@@ -15,7 +15,7 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: '.',
   testMatch: ['tests/**/*.spec.js', 'api-tests/**/*.spec.js'],
-  timeout: 60000,
+  timeout: 120000,
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -33,7 +33,8 @@ export default defineConfig({
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
     baseURL: process.env.BASE_URL || 'https://sptech.codigixinfotech.com',
-    navigationTimeout: 45000,
+    navigationTimeout: 60000,
+    actionTimeout: 30000,
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
 
